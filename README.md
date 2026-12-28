@@ -1,16 +1,50 @@
-# kp_travel
+# KP Travel — Trip Planning & Booking
 
-A new Flutter project.
+A Flutter travel-planning application for exploring trip options, preparing a budget and managing booking-related information.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Trip planning form with destination, date, guest and budget inputs
+- Booking and profile screens
+- Account sign-in, verification and registration flows
+- Firebase packages for authentication, document storage and media
 
-A few resources to get you started if this is your first Flutter project:
+## Technology stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter · Dart · Firebase Auth · Cloud Firestore · Firebase Storage · SharedPreferences
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Getting started
+
+### Prerequisites
+
+- Flutter SDK and Dart compatible with [the project manifest](pubspec.yaml) (Dart constraint: `^3.6.1`).
+- A supported device/emulator and the required platform development tools.
+- Set up an authorized Firebase project and its platform configuration before testing authentication or data-backed features. Review the app's Firebase initialization and dependencies in `pubspec.yaml`.
+
+### Run locally
+
+```bash
+git clone https://github.com/ShaheerAli5/kp_travel-master.git
+cd kp_travel-master
+flutter pub get
+flutter run
+```
+
+### Development checks
+
+```bash
+flutter analyze
+flutter test
+```
+
+## Code overview
+
+- [`lib/main.dart`](lib/main.dart)
+- [`lib/screens/`](lib/screens/)
+- [`lib/calculation.dart`](lib/calculation.dart)
+
+## Project status
+
+Booking screens and sample information are present. A live reservation/payment service has not been verified.
+
+Setup commands are provided as a development guide; a build or live deployment has not been verified as part of this documentation update.
